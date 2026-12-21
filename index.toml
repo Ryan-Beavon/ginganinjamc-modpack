@@ -1,0 +1,121 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "2828038764bffd157cc0f9fec205edb46c92b188471bf1abf3a6909f42cd90bc"
+metafile = true
+
+[[files]]
+file = "mods/biomes-o-plenty.pw.toml"
+hash = "f1e515a66d9145403eacf39cf54277e28e95e7e4b0f14a52edbebed75715163d"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "30fa9d297cd88b1334caa56bb39e0363bf39e4121e3c482f0d51eda0bbba1adf"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "29812ebac59e90d3f42c6f8068830379bc32380b3d19140789e57ed998061130"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "58c1416773c5c89b557fe76311734c3107bf32f5d127f1b296c090358578a1d7"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "b7c3de881dc2703ced64e050217f6220ad137a6c65865e948d4d693beda6940f"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "17b73ed54ab82a28148d258447edc9ab164d342cf7363d1064dec6ba6fb34165"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "e1eaefd9c9fc0ab83a569727dc12262be2e4570f7ba2eb2546cb7a3d113cc055"
+metafile = true
+
+[[files]]
+file = "mods/macaws-bridges.pw.toml"
+hash = "e2db7ed1b057032e21af69ab28e54e3775e7c942440b717f3d89681921a78c3c"
+metafile = true
+
+[[files]]
+file = "mods/macaws-doors.pw.toml"
+hash = "ceebdfd7ca90d15d58d886859832cf91dbcd9df1804cc4a2f6a771f164b581e8"
+metafile = true
+
+[[files]]
+file = "mods/macaws-fences-and-walls.pw.toml"
+hash = "565435f5c1309e97bf0714e47a1afaf25397179bc4f0e241a4c53296c0d8384c"
+metafile = true
+
+[[files]]
+file = "mods/macaws-furniture.pw.toml"
+hash = "e9e6c996e27bfd06ea7f9f66c61e0ca66d2ee8b7c816426fcc7a72ea46b9980a"
+metafile = true
+
+[[files]]
+file = "mods/macaws-holidays.pw.toml"
+hash = "443bb4cd4329946803afea6ecfe9a6d7df1dbadddb93656ac825de439f02ef50"
+metafile = true
+
+[[files]]
+file = "mods/macaws-lights-and-lamps.pw.toml"
+hash = "79e1de58636ac45c5dbb8ae5db907b9c38c0fb0be47afbed72906bc28a62c83a"
+metafile = true
+
+[[files]]
+file = "mods/macaws-paths-and-pavings.pw.toml"
+hash = "bbc873ab00cd1dc9e100109115917fa7f0e02cb39c7992b0982aacf8aa51e248"
+metafile = true
+
+[[files]]
+file = "mods/macaws-roofs.pw.toml"
+hash = "08b443da36051f556b8f4c6476ae823d1bbf429dc3f54db5a275fd90b7351459"
+metafile = true
+
+[[files]]
+file = "mods/macaws-stairs.pw.toml"
+hash = "2b8b127f46d5b47bd30e920c8703c73deba6d83c3010754382516cdf9848bf7f"
+metafile = true
+
+[[files]]
+file = "mods/macaws-trapdoors.pw.toml"
+hash = "d3fce889cc902dcd1656253d30cfd80ba2e3ad502268a7e0084e3df747ebfdd8"
+metafile = true
+
+[[files]]
+file = "mods/macaws-windows.pw.toml"
+hash = "1509c90e236b10354ffe80dbb0e8da5d14a2003cc140148b8a8853fd62633707"
+metafile = true
+
+[[files]]
+file = "mods/shogi.pw.toml"
+hash = "12e87ac49b1b0cbf3ea8e2654a38ccbe4e8db437764953e018eae6d727e73d99"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "e80a074143b66e2f0d963dede81ff9ea5f52d8eb3b77c841d509dc2bb4c8ff9f"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "198f8eadaa8cbb499f24b10687f45f2343d40d851cce21bafa508ae765ab4b35"
+metafile = true
+
+[[files]]
+file = "mods/terrablender.pw.toml"
+hash = "9a7be7101cf317a9661e3b73b4f161b25aa35212c7cc1dfd027437a73ba6eef6"
+metafile = true
+
+[[files]]
+file = "mods/waystones.pw.toml"
+hash = "6c3757a06e8f978cc077304732a52e4bbaf49ec980b5e657dfe458414fdcf2e5"
+metafile = true
