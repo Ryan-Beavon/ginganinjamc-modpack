@@ -96,6 +96,11 @@ hash = "1509c90e236b10354ffe80dbb0e8da5d14a2003cc140148b8a8853fd62633707"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+hash = "9ea0b5abd1d21448bdaa424603df89ab1c7f1eecd6fa78209e2e9ceb8668da8b"
+metafile = true
+
+[[files]]
 file = "mods/shogi.pw.toml"
 hash = "12e87ac49b1b0cbf3ea8e2654a38ccbe4e8db437764953e018eae6d727e73d99"
 metafile = true
