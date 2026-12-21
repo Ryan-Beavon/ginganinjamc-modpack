@@ -1,12 +1,12 @@
 name = "GingaNinja MC"
 author = "Ryan"
-version = "2026.12.21.2243"
+version = "2026.12.21.2349"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "c0655c0c41e38fd2064e822b375f55f372a80bd8a71a85f8f5df46f928784979"
+hash = "42fe25f9b8b62362a0b6928d2e0b96bd8f7dcdb6bdd1e18952341f721fece818"
 
 [versions]
 minecraft = "26.3"

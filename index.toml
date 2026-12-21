@@ -41,11 +41,6 @@ hash = "e1eaefd9c9fc0ab83a569727dc12262be2e4570f7ba2eb2546cb7a3d113cc055"
 metafile = true
 
 [[files]]
-file = "mods/macaws-bridges.pw.toml"
-hash = "e2db7ed1b057032e21af69ab28e54e3775e7c942440b717f3d89681921a78c3c"
-metafile = true
-
-[[files]]
 file = "mods/macaws-doors.pw.toml"
 hash = "ceebdfd7ca90d15d58d886859832cf91dbcd9df1804cc4a2f6a771f164b581e8"
 metafile = true
@@ -61,11 +56,6 @@ hash = "e9e6c996e27bfd06ea7f9f66c61e0ca66d2ee8b7c816426fcc7a72ea46b9980a"
 metafile = true
 
 [[files]]
-file = "mods/macaws-holidays.pw.toml"
-hash = "443bb4cd4329946803afea6ecfe9a6d7df1dbadddb93656ac825de439f02ef50"
-metafile = true
-
-[[files]]
 file = "mods/macaws-lights-and-lamps.pw.toml"
 hash = "79e1de58636ac45c5dbb8ae5db907b9c38c0fb0be47afbed72906bc28a62c83a"
 metafile = true
@@ -76,18 +66,8 @@ hash = "bbc873ab00cd1dc9e100109115917fa7f0e02cb39c7992b0982aacf8aa51e248"
 metafile = true
 
 [[files]]
-file = "mods/macaws-roofs.pw.toml"
-hash = "08b443da36051f556b8f4c6476ae823d1bbf429dc3f54db5a275fd90b7351459"
-metafile = true
-
-[[files]]
 file = "mods/macaws-stairs.pw.toml"
 hash = "2b8b127f46d5b47bd30e920c8703c73deba6d83c3010754382516cdf9848bf7f"
-metafile = true
-
-[[files]]
-file = "mods/macaws-trapdoors.pw.toml"
-hash = "d3fce889cc902dcd1656253d30cfd80ba2e3ad502268a7e0084e3df747ebfdd8"
 metafile = true
 
 [[files]]
