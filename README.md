@@ -58,7 +58,9 @@ These can't update by themselves, but they can import the same pack:
 ### What's in the pack
 
 - [Balm](https://modrinth.com/mod/balm)
+- [Beautify: Refabricated](https://modrinth.com/mod/beautify-refabricated)
 - [Biomes O' Plenty](https://modrinth.com/mod/biomes-o-plenty)
+- [Blahaj - Replushed](https://modrinth.com/mod/blaha-replushed)
 - [Cloth Config API](https://modrinth.com/mod/cloth-config)
 - [Fabric API](https://modrinth.com/mod/fabric-api)
 - [FerriteCore](https://modrinth.com/mod/ferrite-core)
@@ -128,4 +130,4 @@ To be whitelisted, give Ryan your **full gamertag, including any numbers** (for 
 | Console: "Door" error and it never connects | Use BedrockTogether, not another LAN app. |
 | Worked yesterday, not today | The server may be off. Ask Ryan. |
 
-_Pack version 2026.12.22.1515._
+_Pack version 2026.12.22.1722._

@@ -1,12 +1,12 @@
 name = "Neon Rift"
 author = "Ryan"
-version = "2026.12.22.1515"
+version = "2026.12.22.1722"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "42fe25f9b8b62362a0b6928d2e0b96bd8f7dcdb6bdd1e18952341f721fece818"
+hash = "744be76ff66ecadbd037dc7b77085bbfdd0e0c2002b1e21ad84f0956bb5b1128"
 
 [versions]
 minecraft = "26.3"

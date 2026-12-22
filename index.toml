@@ -6,8 +6,18 @@ hash = "2828038764bffd157cc0f9fec205edb46c92b188471bf1abf3a6909f42cd90bc"
 metafile = true
 
 [[files]]
+file = "mods/beautify-refabricated.pw.toml"
+hash = "8e77089cfcf4326133621e36dffed0f211f7d47e6a077f788ac91155f678daff"
+metafile = true
+
+[[files]]
 file = "mods/biomes-o-plenty.pw.toml"
 hash = "f1e515a66d9145403eacf39cf54277e28e95e7e4b0f14a52edbebed75715163d"
+metafile = true
+
+[[files]]
+file = "mods/blaha-replushed.pw.toml"
+hash = "ac05c19d4756b003078f876693229f90b41b20be2d1e2966eb148371fad9cbd1"
 metafile = true
 
 [[files]]
