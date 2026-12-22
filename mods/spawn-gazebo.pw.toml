@@ -1,0 +1,12 @@
+name = "Spawn Gazebo"
+filename = "spawn-gazebo-fabric-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Sfz10sj4/versions/Vv6nbLuO/spawn-gazebo-fabric-1.4.0.jar"
+hash-format = "sha512"
+hash = "a7bdac5f334e4714cd3386bf3f12dbaf66c3ad889fe8a5149d55850342b1ffb50a0206788a2c75221632acedbdf9e09e46bf58cdfa5bd0c8ef90e646110d2615"
+[update]
+[update.modrinth]
+mod-id = "Sfz10sj4"
+version = "Vv6nbLuO"
