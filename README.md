@@ -4,6 +4,20 @@ A modded survival server you can join from **Java Edition** (PC) or **Bedrock Ed
 
 This repository holds the Java modpack. It updates automatically whenever the server's mods change, so you never copy mods by hand.
 
+## Contents
+
+**Pick your platform:**
+
+| I play on… | Go to |
+| --- | --- |
+| PC, Java Edition | [Java Edition (PC)](#java-edition-pc) |
+| PC, Java, with Prism or MultiMC (recommended) | [Prism Launcher or MultiMC](#prism-launcher-or-multimc-recommended-mods-update-automatically) |
+| PC, Java, with Modrinth App, CurseForge or ATLauncher | [Other launchers](#modrinth-app-curseforge-atlauncher-or-other-launchers) |
+| Phone, tablet or Windows (Bedrock) | [Bedrock on phone, tablet or Windows](#bedrock-on-phone-tablet-or-windows) |
+| Xbox, PlayStation or Switch | [Bedrock on consoles](#bedrock-on-xbox-playstation-or-switch) |
+
+**Also:** [Server details](#server-details) · [What's in the pack](#whats-in-the-pack) · [What to expect on Bedrock](#what-to-expect-on-bedrock) · [Can't connect?](#cant-connect)
+
 ## Server details
 
 | | |
@@ -114,4 +128,4 @@ To be whitelisted, give Ryan your **full gamertag, including any numbers** (for 
 | Console: "Door" error and it never connects | Use BedrockTogether, not another LAN app. |
 | Worked yesterday, not today | The server may be off. Ask Ryan. |
 
-_Pack version 2026.12.22.0155._
+_Pack version 2026.12.22.0201._
