@@ -96,11 +96,6 @@ hash = "198f8eadaa8cbb499f24b10687f45f2343d40d851cce21bafa508ae765ab4b35"
 metafile = true
 
 [[files]]
-file = "mods/spawn-gazebo.pw.toml"
-hash = "9324f6d3bfed4a74db6840ad49372c9b3e655f00e0693f57c33c4e754e3c4365"
-metafile = true
-
-[[files]]
 file = "mods/terrablender.pw.toml"
 hash = "9a7be7101cf317a9661e3b73b4f161b25aa35212c7cc1dfd027437a73ba6eef6"
 metafile = true

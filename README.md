@@ -76,7 +76,6 @@ These can't update by themselves, but they can import the same pack:
 - [Shogi](https://modrinth.com/mod/shogi)
 - [Simple Voice Chat](https://modrinth.com/mod/simple-voice-chat)
 - [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) (optional)
-- [Spawn Gazebo](https://modrinth.com/mod/spawn-gazebo)
 - [TerraBlender](https://modrinth.com/mod/terrablender)
 - [Waystones](https://modrinth.com/mod/waystones)
 
@@ -129,4 +128,4 @@ To be whitelisted, give Ryan your **full gamertag, including any numbers** (for 
 | Console: "Door" error and it never connects | Use BedrockTogether, not another LAN app. |
 | Worked yesterday, not today | The server may be off. Ask Ryan. |
 
-_Pack version 2026.12.22.1514._
+_Pack version 2026.12.22.1515._
