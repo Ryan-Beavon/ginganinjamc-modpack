@@ -1,6 +1,6 @@
-# GingaNinja MC: how to join
+# Neon Rift: how to join
 
-A modded survival server you can join from **Java Edition** (PC) or **Bedrock Edition** (phone, tablet, Windows, Xbox, PlayStation, Switch). Pick your platform below.
+Neon Rift is a modded survival server you can join from **Java Edition** (PC) or **Bedrock Edition** (phone, tablet, Windows, Xbox, PlayStation, Switch). Pick your platform below.
 
 This repository holds the Java modpack. It updates automatically whenever the server's mods change, so you never copy mods by hand.
 
@@ -128,4 +128,4 @@ To be whitelisted, give Ryan your **full gamertag, including any numbers** (for 
 | Console: "Door" error and it never connects | Use BedrockTogether, not another LAN app. |
 | Worked yesterday, not today | The server may be off. Ask Ryan. |
 
-_Pack version 2026.12.22.0325._
+_Pack version 2026.12.22.1333._
