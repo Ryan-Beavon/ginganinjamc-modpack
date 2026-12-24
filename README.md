@@ -130,4 +130,4 @@ To be whitelisted, give Ryan your **full gamertag, including any numbers** (for 
 | Console: "Door" error and it never connects | Use BedrockTogether, not another LAN app. |
 | Worked yesterday, not today | The server may be off. Ask Ryan. |
 
-_Pack version 2026.12.22.1722._
+_Pack version 2026.12.24.2010._
